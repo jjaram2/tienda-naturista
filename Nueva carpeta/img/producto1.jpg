@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect fill="#2E7D32" width="300" height="300"/>
+  <text x="150" y="140" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Vitamina C</text>
+  <text x="150" y="170" font-family="Arial" font-size="16" fill="white" text-anchor="middle">1000mg</text>
+  <text x="150" y="200" font-family="Arial" font-size="14" fill="#A5D6A7" text-anchor="middle">S/ 39.90</text>
+</svg>

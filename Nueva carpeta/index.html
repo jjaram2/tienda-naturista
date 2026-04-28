@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Tienda Naturista - Productos 100% Naturales</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> (01) 234-5678</span>
+                        <span><i class="fas fa-whatsapp"></i> 999 999 999</span>
+                    </div>
+                    <div class="header-top-right">
+                        <a href="#"><i class="fas fa-facebook"></i></a>
+                        <a href="#"><i class="fas fa-instagram"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                            <span class="logo-text">Natur<span>ista</span></span>
+                        </a>
+                    </div>
+                    <div class="search-bar">
+                        <input type="text" id="buscador" placeholder="Buscar productos...">
+                        <button type="button" id="btn-buscar"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="header-actions">
+                        <div class="user-menu">
+                            <a href="#" id="btn-login"><i class="fas fa-user"></i> Iniciar Sesión</a>
+                        </div>
+                        <div class="cart-icon">
+                            <a href="#" id="btn-carrito">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="#">Categorías</a>
+                        <ul class="submenu">
+                            <li><a href="#">Vitaminas y Suplementos</a></li>
+                            <li><a href="#">Hierbas Medicinales</a></li>
+                            <li><a href="#">Cremas y Ungüentos</a></li>
+                            <li><a href="#">Tés e Infusiones</a></li>
+                            <li><a href="#">Aceites Esenciales</a></li>
+                            <li><a href="#">Alimentación Saludable</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Slider -->
+    <section class="slider">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='500' viewBox='0 0 1920 500'%3E%3Crect fill='%232E7D32' width='1920' height='500'/%3E%3Ctext x='960' y='200' font-family='Arial' font-size='48' fill='white' text-anchor='middle'%3EBienvenido a Tu Tienda Naturista%3C/text%3E%3Ctext x='960' y='270' font-family='Arial' font-size='24' fill='%23A5D6A7' text-anchor='middle'%3ELos mejores productos naturales para tu bienestar%3C/text%3E%3Ccircle cx='200' cy='250' r='80' fill='%234CAF50'/%3E%3Ctext x='200' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%8C%BF%3C/text%3E%3Ccircle cx='1720' cy='250' r='80' fill='%234CAF50'/%3E%3Ctext x='1720' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E" alt="Bienvenido a Tu Tienda Naturista">
+                <div class="slide-content">
+                    <h1>Bienvenido a Tu Tienda Naturista</h1>
+                    <p>Los mejores productos naturales para tu bienestar</p>
+                    <a href="productos.html" class="btn btn-primary">Ver Productos</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='500' viewBox='0 0 1920 500'%3E%3Crect fill='%231B5E20' width='1920' height='500'/%3E%3Ctext x='960' y='200' font-family='Arial' font-size='48' fill='white' text-anchor='middle'%3EProductos 100%25 Naturales%3C/text%3E%3Ctext x='960' y='270' font-family='Arial' font-size='24' fill='%23A5D6A7' text-anchor='middle'%3ECalidad garantizada para tu salud%3C/text%3E%3Ccircle cx='200' cy='250' r='80' fill='%232E7D32'/%3E%3Ctext x='200' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%8C%BF%3C/text%3E%3Ccircle cx='1720' cy='250' r='80' fill='%232E7D32'/%3E%3Ctext x='1720' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E" alt="Productos 100% Naturales">
+                <div class="slide-content">
+                    <h1>Productos 100% Naturales</h1>
+                    <p>Calidad garantizada para tu salud</p>
+                    <a href="productos.html" class="btn btn-primary">Ver Productos</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='500' viewBox='0 0 1920 500'%3E%3Crect fill='%238D6E63' width='1920' height='500'/%3E%3Ctext x='960' y='200' font-family='Arial' font-size='48' fill='white' text-anchor='middle'%3EEnv%c3%ados a Todo el Pa%c3%ads%3C/text%3E%3Ctext x='960' y='270' font-family='Arial' font-size='24' fill='%23D7CCC8' text-anchor='middle'%3ERecibe tus productos en la comodidad de tu hogar%3C/text%3E%3Ccircle cx='200' cy='250' r='80' fill='%236D4C41'/%3E%3Ctext x='200' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%A5%8A%3C/text%3E%3Ccircle cx='1720' cy='250' r='80' fill='%236D4C41'/%3E%3Ctext x='1720' y='260' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E%F0%9F%A5%8A%3C/text%3E%3C/svg%3E" alt="Envíos a Todo el País">
+                <div class="slide-content">
+                    <h1>Envíos a Todo el País</h1>
+                    <p>Recibe tus productos en la comodidad de tu hogar</p>
+                    <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="slider-dots"></div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Nuestras Categorías</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Vitaminas y Suplementos</h3>
+                    <p>Vitaminas y suplementos para tu salud</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Hierbas Medicinales</h3>
+                    <p>Hierbas naturales para tratamientos alternativos</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-pump-medical"></i>
+                    </div>
+                    <h3>Cremas y Ungüentos</h3>
+                    <p>Productos tópicos naturales</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Tés e Infusiones</h3>
+                    <p>Tés e infusiones naturales</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Aceites Esenciales</h3>
+                    <p>Aceites puros y naturales</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <h3>Alimentación Saludable</h3>
+                    <p>Productos orgánicos y saludables</p>
+                    <a href="#" class="category-link">Ver más <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Productos Destacados</h2>
+            <div class="products-grid" id="productos-destacados">
+                <!-- Los productos se cargarán dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Promocional -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <h2>¡Envío Gratis en pedidos mayores a S/100!</h2>
+                <p>Descubre nuestros productos naturales y mejora tu calidad de vida</p>
+                <a href="productos.html" class="btn btn-white">Ver Ofertas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Nuevos -->
+    <section class="new-products">
+        <div class="container">
+            <h2 class="section-title">Nuevos Productos</h2>
+            <div class="products-grid" id="productos-nuevos">
+                <!-- Los productos se cargarán dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excelente calidad de productos naturales. Muy recomendable para quienes buscan alternativas saludables."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>María García</h4>
+                            <span>Cliente satisfecha</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Gran variedad de productos naturistas. El envío fue rápido y los productos de excelente calidad."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <span>Cliente frecuente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Me encanta la atención y los productos. Siempre encuentro lo que necesito para mi bienestar."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Ana López</h4>
+                            <span>Cliente habitual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Suscríbete a nuestro boletín</h2>
+                <p>Recibe ofertas especiales y noticias sobre productos naturales</p>
+                <form class="newsletter-form" id="form-newsletter">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                        <span class="logo-text">Natur<span>ista</span></span>
+                    </div>
+                    <p>Tu tienda de confianza para productos naturales y saludables. Comprometidos con tu bienestar.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="#">Nosotros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Vitaminas y Suplementos</a></li>
+                        <li><a href="#">Hierbas Medicinales</a></li>
+                        <li><a href="#">Tés e Infusiones</a></li>
+                        <li><a href="#">Aceites Esenciales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Lima</li>
+                        <li><i class="fas fa-phone"></i> (01) 234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@naturista.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Sáb: 9am - 8pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tu Tienda Naturista. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div class="modal" id="modal-login">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form id="form-login">
+                <div class="form-group">
+                    <label for="login-email">Correo electrónico</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Iniciar Sesión</button>
+            </form>
+            <p class="modal-footer-text">¿No tienes cuenta? <a href="#" id="btn-register">Regístrate aquí</a></p>
+        </div>
+    </div>
+
+    <!-- Modal de Carrito -->
+    <div class="modal" id="modal-carrito">
+        <div class="modal-content modal-carrito">
+            <span class="modal-close">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <div id="carrito-items">
+                <!-- Los items del carrito se cargarán dinámicamente -->
+            </div>
+            <div class="carrito-total">
+                <p>Total: <span id="carrito-total">S/ 0.00</span></p>
+            </div>
+            <button class="btn btn-primary btn-block" id="btn-checkout">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

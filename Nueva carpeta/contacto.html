@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Tu Tienda Naturista</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> (01) 234-5678</span>
+                        <span><i class="fas fa-whatsapp"></i> 999 999 999</span>
+                    </div>
+                    <div class="header-top-right">
+                        <a href="#"><i class="fas fa-facebook"></i></a>
+                        <a href="#"><i class="fas fa-instagram"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                            <span class="logo-text">Natur<span>ista</span></span>
+                        </a>
+                    </div>
+                    <div class="search-bar">
+                        <input type="text" id="buscador" placeholder="Buscar productos...">
+                        <button type="button" id="btn-buscar"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="header-actions">
+                        <div class="user-menu">
+                            <a href="#" id="btn-login"><i class="fas fa-user"></i> Iniciar Sesión</a>
+                        </div>
+                        <div class="cart-icon">
+                            <a href="#" id="btn-carrito">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="#">Categorías</a>
+                        <ul class="submenu">
+                            <li><a href="#">Vitaminas y Suplementos</a></li>
+                            <li><a href="#">Hierbas Medicinales</a></li>
+                            <li><a href="#">Cremas y Ungüentos</a></li>
+                            <li><a href="#">Tés e Infusiones</a></li>
+                            <li><a href="#">Aceites Esenciales</a></li>
+                            <li><a href="#">Alimentación Saludable</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li>Contacto</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Página de Contacto -->
+    <section class="contact-page">
+        <div class="container">
+            <h1 class="page-title">Contáctanos</h1>
+            <p class="page-subtitle">Estamos aquí para ayudarte. Escríbenos y te responderemos a la brevedad.</p>
+            
+            <div class="contact-layout">
+                <!-- Información de contacto -->
+                <div class="contact-info-section">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Dirección</h3>
+                        <p>Av. Principal 123, Lima<br>Perú</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Teléfono</h3>
+                        <p>(01) 234-5678<br>999 999 999</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Correo</h3>
+                        <p>info@naturista.com<br>soporte@naturista.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Horario</h3>
+                        <p>Lunes a Sábado: 9am - 8pm<br>Domingos: 10am - 6pm</p>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="contact-form-section">
+                    <h2>Envíanos un mensaje</h2>
+                    <form id="form-contacto" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contacto-nombre">Nombre completo *</label>
+                                <input type="text" id="contacto-nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contacto-email">Correo electrónico *</label>
+                                <input type="email" id="contacto-email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contacto-telefono">Teléfono</label>
+                                <input type="tel" id="contacto-telefono">
+                            </div>
+                            <div class="form-group">
+                                <label for="contacto-asunto">Asunto *</label>
+                                <select id="contacto-asunto" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="consulta">Consulta sobre productos</option>
+                                    <option value="pedido">Información de pedido</option>
+                                    <option value="sugerencia">Sugerencia</option>
+                                    <option value="queja">Queja o reclamo</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto-mensaje">Mensaje *</label>
+                            <textarea id="contacto-mensaje" rows="6" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required>
+                                <span>Acepto la política de privacidad</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Mapa -->
+            <div class="contact-map">
+                <h2>Nuestra Ubicación</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.966799999999!2d-77.0428!3d-12.0464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAyJzQ0LjAiTiA3N8KwMDInNDQuMCJF!5e0!3m2!1ses!2spe!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                        <span class="logo-text">Natur<span>ista</span></span>
+                    </div>
+                    <p>Tu tienda de confianza para productos naturales y saludables. Comprometidos con tu bienestar.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="#">Nosotros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Vitaminas y Suplementos</a></li>
+                        <li><a href="#">Hierbas Medicinales</a></li>
+                        <li><a href="#">Tés e Infusiones</a></li>
+                        <li><a href="#">Aceites Esenciales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Lima</li>
+                        <li><i class="fas fa-phone"></i> (01) 234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@naturista.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Sáb: 9am - 8pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tu Tienda Naturista. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div class="modal" id="modal-login">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form id="form-login">
+                <div class="form-group">
+                    <label for="login-email">Correo electrónico</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Iniciar Sesión</button>
+            </form>
+            <p class="modal-footer-text">¿No tienes cuenta? <a href="#" id="btn-register">Regístrate aquí</a></p>
+        </div>
+    </div>
+
+    <!-- Modal de Carrito -->
+    <div class="modal" id="modal-carrito">
+        <div class="modal-content modal-carrito">
+            <span class="modal-close">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <div id="carrito-items"></div>
+            <div class="carrito-total">
+                <p>Total: <span id="carrito-total">S/ 0.00</span></p>
+            </div>
+            <button class="btn btn-primary btn-block" id="btn-checkout">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
