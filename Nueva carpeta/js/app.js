@@ -3,14 +3,14 @@
    ===================================================== */
 
 // Datos de productos (simulando base de datos)
-const TASA_CAMBIO = 1000; // 1 sol ≈ 1000 COP
+// Moneda: Soles (PEN) - Perú
 const productos = [
     {
         id: 1,
         nombre: "Vitamina C 1000mg",
         descripcion_corta: "Suplemento de vitamina C para fortalecer el sistema inmunológico",
-        precio: 45000,
-        precio_oferta: 39900,
+        precio: 45.00,
+        precio_oferta: 39.90,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%232E7D32' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EVitamina C%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3E1000mg%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23A5D6A7' text-anchor='middle'%3ES/ 39.90%3C/text%3E%3C/svg%3E",
         id_categoria: 1,
         categoria: "Vitaminas y Suplementos",
@@ -24,7 +24,7 @@ const productos = [
         id: 2,
         nombre: "Omega 3 Fish Oil",
         descripcion_corta: "Aceite de pescado rico en ácidos grasos omega-3",
-        precio: 65000,
+        precio: 65.00,
         precio_oferta: null,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%231E88E5' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EOmega 3%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3EFish Oil%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23BBDEFB' text-anchor='middle'%3ES/ 65.00%3C/text%3E%3C/svg%3E",
         id_categoria: 1,
@@ -39,8 +39,8 @@ const productos = [
         id: 3,
         nombre: "Valeriana 500mg",
         descripcion_corta: "Hierba natural para promover la relajación y el sueño",
-        precio: 28000,
-        precio_oferta: 22900,
+        precio: 28.00,
+        precio_oferta: 22.90,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%237B5544' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EValeriana%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3E500mg%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23D7CCC8' text-anchor='middle'%3ES/ 22.90%3C/text%3E%3C/svg%3E",
         id_categoria: 2,
         categoria: "Hierbas Medicinales",
@@ -54,7 +54,7 @@ const productos = [
         id: 4,
         nombre: "Crema de Aloe Vera",
         descripcion_corta: "Crema hidratante con aloe vera puro para la piel",
-        precio: 35000,
+        precio: 35.00,
         precio_oferta: null,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%234CAF50' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EAloe Vera%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3ECrema%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23C8E6C9' text-anchor='middle'%3ES/ 35.00%3C/text%3E%3C/svg%3E",
         id_categoria: 3,
@@ -69,8 +69,8 @@ const productos = [
         id: 5,
         nombre: "Té Verde Orgánico",
         descripcion_corta: "Té verde 100% orgánico de alta calidad",
-        precio: 22000,
-        precio_oferta: 18900,
+        precio: 22.00,
+        precio_oferta: 18.90,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%23388E3C' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3ETé Verde%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3EOrgánico%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23C8E6C9' text-anchor='middle'%3ES/ 18.90%3C/text%3E%3C/svg%3E",
         id_categoria: 4,
         categoria: "Tés e Infusiones",
@@ -84,7 +84,7 @@ const productos = [
         id: 6,
         nombre: "Aceite Esencial de Lavanda",
         descripcion_corta: "Aceite esencial puro de lavanda para aromaterapia",
-        precio: 42000,
+        precio: 42.00,
         precio_oferta: null,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%237E57C2' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='20' fill='white' text-anchor='middle'%3EAceite de%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3ELavanda%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23D1C4E9' text-anchor='middle'%3ES/ 42.00%3C/text%3E%3C/svg%3E",
         id_categoria: 5,
@@ -99,8 +99,8 @@ const productos = [
         id: 7,
         nombre: "Miel de Abeja Orgánica",
         descripcion_corta: "Miel 100% orgánica pura de abeja",
-        precio: 38000,
-        precio_oferta: 32900,
+        precio: 38.00,
+        precio_oferta: 32.90,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%23FF8F00' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EMiel%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3EOrgánica%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23FFE0B2' text-anchor='middle'%3ES/ 32.90%3C/text%3E%3C/svg%3E",
         id_categoria: 6,
         categoria: "Alimentación Saludable",
@@ -114,8 +114,8 @@ const productos = [
         id: 8,
         nombre: "Multivitamínico Complejo",
         descripcion_corta: "Complejo multivitamínico para adultos",
-        precio: 55000,
-        precio_oferta: 49900,
+        precio: 55.00,
+        precio_oferta: 49.90,
         imagen: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Crect fill='%23E91E63' width='300' height='300'/%3E%3Ctext x='150' y='140' font-family='Arial' font-size='20' fill='white' text-anchor='middle'%3EMultivitam%C3%ADnico%3C/text%3E%3Ctext x='150' y='170' font-family='Arial' font-size='16' fill='white' text-anchor='middle'%3EComplejo%3C/text%3E%3Ctext x='150' y='200' font-family='Arial' font-size='14' fill='%23F8BBD9' text-anchor='middle'%3ES/ 49.90%3C/text%3E%3C/svg%3E",
         id_categoria: 1,
         categoria: "Vitaminas y Suplementos",
@@ -127,8 +127,28 @@ const productos = [
     }
 ];
 
-// Carrito de compras
+// Carrito de compras (con persistencia localStorage)
 let carrito = [];
+
+// =====================================================
+// PERSISTENCIA DEL CARRITO (localStorage)
+// =====================================================
+function guardarCarrito() {
+    localStorage.setItem('carrito_naturista', JSON.stringify(carrito));
+}
+
+function cargarCarrito() {
+    const saved = localStorage.getItem('carrito_naturista');
+    if (saved) {
+        try {
+            carrito = JSON.parse(saved);
+            actualizarCarrito();
+        } catch (e) {
+            console.error('Error al cargar el carrito:', e);
+            carrito = [];
+        }
+    }
+}
 
 // =====================================================
 // INICIALIZACIÓN
@@ -137,11 +157,14 @@ console.log('Inicializando aplicación...');
 
 document.addEventListener('DOMContentLoaded', function() {
     console.log('DOM cargado, iniciando funciones...');
+    cargarCarrito(); // Cargar carrito guardado
     inicializarSlider();
     cargarProductosDestacados();
     cargarProductosNuevos();
     cargarTodosProductos();
     inicializarEventos();
+    inicializarFiltrosCategoria();
+    inicializarCheckout();
     console.log('Aplicación inicializada correctamente');
 });
 
@@ -233,9 +256,9 @@ function crearCardProducto(producto) {
             : '';
     
     const precioHTML = producto.precio_oferta
-        ? `<span class="price-current">$ ${producto.precio_oferta.toLocaleString('es-CO')} COP</span>
-           <span class="price-original">$ ${producto.precio.toLocaleString('es-CO')} COP</span>`
-        : `<span class="price-current">$ ${producto.precio.toLocaleString('es-CO')} COP</span>`;
+        ? `<span class="price-current">S/ ${producto.precio_oferta.toFixed(2)}</span>
+           <span class="price-original">S/ ${producto.precio.toFixed(2)}</span>`
+        : `<span class="price-current">S/ ${producto.precio.toFixed(2)}</span>`;
     
     const starsHTML = '★'.repeat(producto.calificacion) + '☆'.repeat(5 - producto.calificacion);
     
@@ -300,6 +323,9 @@ function actualizarCarrito() {
     const totalItems = carrito.reduce((sum, item) => sum + item.cantidad, 0);
     cartCount.textContent = totalItems;
     
+    // Guardar en localStorage
+    guardarCarrito();
+    
     // Actualizar modal del carrito
     const carritoItems = document.getElementById('carrito-items');
     if (carritoItems) {
@@ -311,34 +337,23 @@ function actualizarCarrito() {
                     <img src="${item.imagen}" alt="${item.nombre}">
                     <div class="carrito-item-info">
                         <h4>${item.nombre}</h4>
-                        <p>$ ${(item.precio_oferta || item.precio).toLocaleString('es-CO')} COP</p>
+                            <p>S/ ${(item.precio_oferta || item.precio).toFixed(2)}</p>
+                        </div>
+                        <div class="carrito-item-quantity">
+                            <button onclick="cambiarCantidad(${item.id}, -1)">-</button>
+                            <span>${item.cantidad}</span>
+                            <button onclick="cambiarCantidad(${item.id}, 1)">+</button>
+                        </div>
+                        <i class="fas fa-trash-alt carrito-item-remove" onclick="eliminarDelCarrito(${item.id})"></i>
                     </div>
-                    <div class="carrito-item-quantity">
-                        <button onclick="cambiarCantidad(${item.id}, -1)">-</button>
-                        <span>${item.cantidad}</span>
-                        <button onclick="cambiarCantidad(${item.id}, 1)">+</button>
-                    </div>
-                    <i class="fas fa-trash-alt carrito-item-remove" onclick="eliminarDelCarrito(${item.id})"></i>
-                </div>
-            `).join('');
-        }
-        
-        // Actualizar total
-        const total = carrito.reduce((sum, item) => sum + (item.precio_oferta || item.precio) * item.cantidad, 0);
-        const totalElement = document.getElementById('carrito-total');
-        if (totalElement) {
-            totalElement.textContent = `$ ${total.toLocaleString('es-CO')} COP`;
-        }
-    }
-}
-
-function cambiarCantidad(id, cambio) {
-    const item = carrito.find(i => i.id === id);
-    if (!item) return;
-    
-    item.cantidad += cambio;
-    
-    if (item.cantidad <= 0) {
+                `).join('');
+            }
+            
+            // Actualizar total
+            const total = carrito.reduce((sum, item) => sum + (item.precio_oferta || item.precio) * item.cantidad, 0);
+            const totalElement = document.getElementById('carrito-total');
+            if (totalElement) {
+                totalElement.textContent = `S/ ${total.toFixed(2)}`;
         eliminarDelCarrito(id);
     } else {
         actualizarCarrito();
@@ -477,9 +492,9 @@ function inicializarEventos() {
     
     if (btnBuscar && buscador) {
         btnBuscar.addEventListener('click', () => {
-            const termino = buscador.value.trim();
+            const termino = buscador.value.trim().toLowerCase();
             if (termino) {
-                mostrarNotificacion(`Buscando: ${termino}`);
+                buscarProductos(termino);
             }
         });
         
@@ -525,6 +540,67 @@ function ordenarProductos(orden) {
 }
 
 // =====================================================
+// BÚSQUEDA DE PRODUCTOS
+// =====================================================
+function buscarProductos(termino) {
+    const container = document.getElementById('todos-productos');
+    if (!container) {
+        // Si no estamos en la página de productos, mostrar notificación
+        mostrarNotificacion(`Buscando: ${termino}`);
+        return;
+    }
+    
+    const resultados = productos.filter(p => 
+        p.nombre.toLowerCase().includes(termino) || 
+        p.descripcion_corta.toLowerCase().includes(termino) ||
+        p.categoria.toLowerCase().includes(termino)
+    );
+    
+    if (resultados.length > 0) {
+        container.innerHTML = resultados.map(p => crearCardProducto(p)).join('');
+        mostrarNotificacion(`Se encontraron ${resultados.length} productos`);
+    } else {
+        container.innerHTML = '<p style="text-align: center; padding: 40px; grid-column: 1/-1;">No se encontraron productos que coincidan con tu búsqueda</p>';
+        mostrarNotificacion('No se encontraron productos');
+    }
+}
+
+// =====================================================
+// FILTRO DE CATEGORÍAS
+// =====================================================
+function filtrarPorCategoria(categoria) {
+    const container = document.getElementById('todos-productos');
+    if (!container) return;
+    
+    let resultados;
+    if (categoria === 'todos') {
+        resultados = productos;
+    } else {
+        resultados = productos.filter(p => p.categoria === categoria);
+    }
+    
+    container.innerHTML = resultados.map(p => crearCardProducto(p)).join('');
+    mostrarNotificacion(`Mostrando: ${categoria === 'todos' ? 'Todos los productos' : categoria}`);
+}
+
+// Inicializar listeners de categorías
+function inicializarFiltrosCategoria() {
+    const categoryLinks = document.querySelectorAll('.category-list a');
+    categoryLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const categoria = link.getAttribute('data-categoria');
+            
+            // Actualizar clase active
+            categoryLinks.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+            
+            filtrarPorCategoria(categoria);
+        });
+    });
+}
+
+// =====================================================
 // EXPORTAR FUNCIONES
 // =====================================================
 window.agregarAlCarrito = agregarAlCarrito;
@@ -532,3 +608,41 @@ window.agregarFavorito = agregarFavorito;
 window.verDetalle = verDetalle;
 window.cambiarCantidad = cambiarCantidad;
 window.eliminarDelCarrito = eliminarDelCarrito;
+window.buscarProductos = buscarProductos;
+window.filtrarPorCategoria = filtrarPorCategoria;
+
+// =====================================================
+// CHECKOUT / PAGO
+// =====================================================
+function inicializarCheckout() {
+    const btnCheckout = document.getElementById('btn-checkout');
+    if (btnCheckout) {
+        btnCheckout.addEventListener('click', () => {
+            if (carrito.length === 0) {
+                mostrarNotificacion('Tu carrito está vacío');
+                return;
+            }
+            
+            // Calcular total
+            const total = carrito.reduce((sum, item) => sum + (item.precio_oferta || item.precio) * item.cantidad, 0);
+            
+            // Mostrar confirmación
+            const confirmacion = confirm(`¿Confirmar compra por S/ ${total.toFixed(2)}?\n\nSe procesará tu pedido y te contactaremos.`);
+            
+            if (confirmacion) {
+                // Limpiar carrito
+                carrito = [];
+                guardarCarrito();
+                actualizarCarrito();
+                
+                // Cerrar modal
+                const modalCarrito = document.getElementById('modal-carrito');
+                if (modalCarrito) {
+                    modalCarrito.classList.remove('active');
+                }
+                
+                mostrarNotificacion('¡Pedido confirmado! Te contactaremos pronto');
+            }
+        });
+    }
+}
